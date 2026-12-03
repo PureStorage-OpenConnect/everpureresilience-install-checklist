@@ -1,5 +1,5 @@
-# Everpure Resilience service - Installation Checklist
-Everpure Resilience service Pre-Installation Checklist
+# Everpure Resilience service - Installation Checklists
+Everpure Resilience service Pre-Installation Checklists
 
 ## Overview
 The checklist is used to gather data that is required as part of a deployment and configuration of sites. 
