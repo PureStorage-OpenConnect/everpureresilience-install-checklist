@@ -8,4 +8,4 @@ The checklist is used to gather data that is required as part of a deployment an
 The checklist is a spreadsheet provided in Microsoft Excel format.
 
 ## Support
-You may file an issue, or seek support in the Everpure Community [purecommunity.purestorage.com](https://purecommunity.purestorage.com/category/solution-forums/discussions/cyber-resilience), or contact your Sales Team.
+For support reach out in the Everpure Community [purecommunity.purestorage.com](https://purecommunity.purestorage.com/category/solution-forums/discussions/cyber-resilience), contact your Everpure Resilience service team, or contact your Sales Team.
